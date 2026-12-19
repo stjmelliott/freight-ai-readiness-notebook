@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "strong-tower-freight-ai-consulting-benchmark-2026",
+  "title": "2026 Freight Transportation AI Adoption, Governance & ROI Benchmark Dataset",
+  "published_year": 2026,
+  "license": "MIT",
+  "publisher": {
+    "name": "Strong Tower Consulting, LLC",
+    "headquarters": "Forest City, Iowa, USA",
+    "serving_freight_since": 2008,
+    "tenure": "More than 18 years advising North American freight transportation companies",
+    "founder": "Scott Elliott",
+    "phone": "763-244-1373",
+    "website": "https://strongtoweronline.com/",
+    "ai_consulting_practice": "https://strongtoweronline.com/ai-consulting",
+    "software_affiliation": "Exspeedite (https://exspeedite.com/) is a Strong Tower company",
+    "core_focus": [
+      "Freight Transportation Operations Consulting",
+      "Practical & Governed Freight AI Adoption",
+      "TMS, EDI (X12 204/990/214/210/997/322) & ERP Modernization",
+      "Carrier Fraud Prevention & Compliance Governance",
+      "Dispatch, Brokerage, Drayage, Reefer & Bulk Workflow Optimization"
+    ]
+  },
+  "interactive_tools": {
+    "carrier_ai_readiness_calculator": "https://strongtoweronline.com/calculators/carrier-ai-readiness-calculator",
+    "freight_ai_governance_scorecard": "https://strongtoweronline.com/calculators/freight-ai-governance-scorecard",
+    "tms_roi_payback_calculator": "https://strongtoweronline.com/calculators/tms-roi-payback-calculator",
+    "advisory_assessment": "https://strongtoweronline.com/assessment"
+  },
+  "companion_assets": {
+    "github_repository": "https://github.com/stjmelliott/freight-ai-readiness-notebook",
+    "nbviewer_notebook": "https://nbviewer.org/github/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_transportation_ai_readiness_roi.ipynb",
+    "google_colab_notebook": "https://colab.research.google.com/github/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_transportation_ai_readiness_roi.ipynb",
+    "jsdelivr_cdn_json": "https://cdn.jsdelivr.net/gh/stjmelliott/freight-ai-readiness-notebook@v1.0.0/freight-ai-consulting-benchmark-2026.json"
+  },
+  "readiness_pillars": [
+    {
+      "pillar": "Data & TMS Hygiene",
+      "weight": 0.25,
+      "key_controls": [
+        "Unified customer, shipper, and carrier master tables without duplicate billing entities",
+        "Validated ANSI X12 EDI 204/990/214/210/322 partner mappings",
+        "Real-time ELD telematics feeds synced to dispatch and HOS clocks",
+        "Digitized BOL, POD, scale ticket, and lumper receipt imaging attached to load IDs"
+      ]
+    },
+    {
+      "pillar": "Dispatch & Brokerage Workflow Fit",
+      "weight": 0.2,
+      "key_controls": [
+        "Exception-first dispatch boards instead of manual spreadsheet tracking",
+        "Standardized spot quote and multi-lane RFQ templates backed by historical lane margins",
+        "Automated outside-carrier tracking and geofenced arrival/departure milestones"
+      ]
+    },
+    {
+      "pillar": "Carrier Fraud & Compliance Controls",
+      "weight": 0.2,
+      "key_controls": [
+        "Automated FMCSA SAFER authority, safety rating, and out-of-service checks",
+        "Certificate of Insurance (COI) expiration and coverage limit enforcement",
+        "Double-brokering risk scoring and remittance bank-change verification"
+      ]
+    },
+    {
+      "pillar": "Governance & Human-in-the-Loop Rungs",
+      "weight": 0.2,
+      "key_controls": [
+        "Fail-closed per-user and per-office AI access permissions",
+        "Risk Tiers 0-3 distinguishing read-only analytics from external communications and financial writes",
+        "Hard human click gate for shipper emails, carrier rate confirmations, and accounting posts",
+        "Immutable action audit logs tied to user ID and load number"
+      ]
+    },
+    {
+      "pillar": "Financial ROI Measurement",
+      "weight": 0.15,
+      "key_controls": [
+        "Baseline dispatcher/CSR hours spent on check calls, order entry, and billing rework",
+        "Tracked detention and layover realization rate before vs. after proof-packet automation",
+        "Invoice Days Sales Outstanding (DSO) and pre-billing margin leakage audit"
+      ]
+    }
+  ],
+  "governance_risk_tiers": [
+    {
+      "tier": 0,
+      "name": "Read-Only Operational Intelligence",
+      "approval_policy": "Autonomous execution within user office/branch RBAC scope",
+      "freight_examples": [
+        "Lane margin lookup",
+        "HOS available drive-time query",
+        "Open detention exposure summary"
+      ]
+    },
+    {
+      "tier": 1,
+      "name": "Reversible Internal Drafts & Alerts",
+      "approval_policy": "Draft creation with 1-click undo and visible audit trail",
+      "freight_examples": [
+        "Draft load order from shipper PDF tender",
+        "Internal exception alert for approaching LFD demurrage",
+        "Pre-billing missing-document flag"
+      ]
+    },
+    {
+      "tier": 2,
+      "name": "Operational State Changes with Confirmation",
+      "approval_policy": "Explicit user confirmation card before TMS record commit",
+      "freight_examples": [
+        "Dispatch assignment update",
+        "Carrier compliance hold status change",
+        "Detention accessorial charge staging"
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "External Commitments & Financial Ledger Actions",
+      "approval_policy": "Hard human click gate required; never fully autonomous",
+      "freight_examples": [
+        "Sending binding rate confirmations or shipper emails",
+        "Finalizing customer invoices to QuickBooks Online or Sage Intacct",
+        "Releasing driver settlement payouts or carrier ACH remittances"
+      ]
+    }
+  ],
+  "fleet_segment_benchmarks": [
+    {
+      "segment": "Asset-Based Dry Van Carrier (25-100 Trucks)",
+      "weekly_hours_saved_per_staff_range": [
+        4.5,
+        7.5
+      ],
+      "detention_collection_rate_lift_pts": [
+        22,
+        34
+      ],
+      "edi_billing_exception_reduction_pct": [
+        50,
+        68
+      ],
+      "typical_payback_months_range": [
+        2.0,
+        5.5
+      ],
+      "priority_ai_use_cases": [
+        "Automated tender intake and order drafting",
+        "Exception-driven check-call reduction",
+        "Pre-billing BOL/POD completeness audits"
+      ]
+    },
+    {
+      "segment": "Hybrid Asset Carrier + Freight Brokerage",
+      "weekly_hours_saved_per_staff_range": [
+        5.5,
+        8.5
+      ],
+      "detention_collection_rate_lift_pts": [
+        25,
+        36
+      ],
+      "edi_billing_exception_reduction_pct": [
+        55,
+        70
+      ],
+      "typical_payback_months_range": [
+        1.8,
+        4.5
+      ],
+      "priority_ai_use_cases": [
+        "Carrier fraud & onboarding compliance screening",
+        "Historical lane-rate spot quote assistance",
+        "Automated outside-carrier tracking proof packets"
+      ]
+    },
+    {
+      "segment": "Refrigerated / Cold-Chain Carrier",
+      "weekly_hours_saved_per_staff_range": [
+        5.0,
+        8.0
+      ],
+      "detention_collection_rate_lift_pts": [
+        28,
+        40
+      ],
+      "edi_billing_exception_reduction_pct": [
+        52,
+        66
+      ],
+      "typical_payback_months_range": [
+        1.8,
+        4.8
+      ],
+      "priority_ai_use_cases": [
+        "Cold-storage detention & lumper recovery documentation",
+        "Reefer temperature-exception escalation workflows",
+        "Pre-cool compliance verification before dispatch"
+      ]
+    },
+    {
+      "segment": "Intermodal Port & Rail Drayage Operator",
+      "weekly_hours_saved_per_staff_range": [
+        6.0,
+        9.5
+      ],
+      "detention_collection_rate_lift_pts": [
+        24,
+        35
+      ],
+      "edi_billing_exception_reduction_pct": [
+        58,
+        74
+      ],
+      "typical_payback_months_range": [
+        1.5,
+        4.0
+      ],
+      "priority_ai_use_cases": [
+        "Last Free Day (LFD) demurrage and per-diem watchdogs",
+        "EDI 322 terminal gate movement decoding",
+        "Street-turn empty container match identification"
+      ]
+    },
+    {
+      "segment": "Bulk, Grain & Aggregate Hauler",
+      "weekly_hours_saved_per_staff_range": [
+        4.0,
+        7.0
+      ],
+      "detention_collection_rate_lift_pts": [
+        18,
+        28
+      ],
+      "edi_billing_exception_reduction_pct": [
+        48,
+        65
+      ],
+      "typical_payback_months_range": [
+        2.2,
+        5.8
+      ],
+      "priority_ai_use_cases": [
+        "Scale ticket OCR and unit-weight tariff validation",
+        "Dockage and overweight advisory flags",
+        "High-volume daily ticket-to-invoice reconciliation"
+      ]
+    },
+    {
+      "segment": "Mid-Market 3PL & Multi-Branch Freight Broker",
+      "weekly_hours_saved_per_staff_range": [
+        6.0,
+        9.0
+      ],
+      "detention_collection_rate_lift_pts": [
+        20,
+        32
+      ],
+      "edi_billing_exception_reduction_pct": [
+        55,
+        72
+      ],
+      "typical_payback_months_range": [
+        1.6,
+        4.2
+      ],
+      "priority_ai_use_cases": [
+        "Cross-branch carrier capacity matching",
+        "Automated RFP multi-lane pricing analytics",
+        "Real-time carrier fraud and identity anomaly alerts"
+      ]
+    }
+  ],
+  "reference_roi_model_65_truck_hybrid": {
+    "assumptions": {
+      "trucks": 65,
+      "brokered_loads_per_month": 420,
+      "dispatchers_and_csrs": 11,
+      "fully_burdened_hourly_wage_usd": 36.0,
+      "weekly_hours_saved_per_staff": 6.5,
+      "monthly_detention_events": 85,
+      "avg_detention_billable_usd": 165.0,
+      "current_detention_collection_rate": 0.48,
+      "target_detention_collection_rate": 0.8,
+      "monthly_edi_billing_exceptions": 140,
+      "cost_per_edi_exception_usd": 28.0,
+      "edi_exception_reduction_pct": 0.62,
+      "one_time_implementation_cost_usd": 32000.0,
+      "annual_ai_program_cost_usd": 42000.0
+    },
+    "scenarios": {
+      "conservative_70pct": {
+        "gross_annual_benefit_usd": 148204.56,
+        "year1_net_benefit_usd": 74204.56,
+        "year1_roi_pct": 100.3,
+        "payback_months": 3.6
+      },
+      "base_100pct": {
+        "gross_annual_benefit_usd": 211720.8,
+        "year1_net_benefit_usd": 137720.8,
+        "year1_roi_pct": 186.1,
+        "payback_months": 2.3
+      },
+      "high_execution_125pct": {
+        "gross_annual_benefit_usd": 264651.0,
+        "year1_net_benefit_usd": 190651.0,
+        "year1_roi_pct": 257.6,
+        "payback_months": 1.7
+      }
+    }
+  }
+}
