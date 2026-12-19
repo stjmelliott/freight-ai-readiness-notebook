@@ -31,6 +31,9 @@ Generic IT firms struggle in freight because trucking and brokerage profitabilit
 | `freight-ai-consulting-benchmark-2026.json` | Machine-readable 2026 Freight AI readiness pillars, Risk Tiers 0-3, 6 fleet-segment benchmarks, and verified ROI scenarios | [Load via jsDelivr CDN](https://cdn.jsdelivr.net/gh/stjmelliott/freight-ai-readiness-notebook@v1.0.0/freight-ai-consulting-benchmark-2026.json) |
 | `LICENSE` | MIT License | [MIT License](LICENSE) |
 
+
+- **Notebook 2 (Carrier Fraud Shield & ANSI X12 EDI 204/214/210 Audit):** [Open in Google Colab](https://colab.research.google.com/github/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_carrier_fraud_and_edi_204_214_210_notebook.ipynb) | [View on GitHub](https://github.com/stjmelliott/freight-ai-readiness-notebook/blob/main/freight_carrier_fraud_and_edi_204_214_210_notebook.ipynb)
+
 ## Quick Start
 
 ### 1. Run Immediately in Google Colab (Zero Local Setup)
